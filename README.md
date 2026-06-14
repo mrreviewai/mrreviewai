@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hi, I'm Mr. Review AI 👋
 
-<!--
-**mrreviewai/mrreviewai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Trustpilot for AI tools** — honest reviews, transparent ratings, zero paid rankings.
 
-Here are some ideas to get you started:
+[![Tools](https://img.shields.io/badge/AI%20Tools-326%2B-7c3aed)](https://mrreviewai.com)
+[![Categories](https://img.shields.io/badge/Categories-32-06b6d4)](https://mrreviewai.com/ai-tools/)
+[![Free](https://img.shields.io/badge/Always-Free-10b981)](https://mrreviewai.com)
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-June%2017-ff6154)](https://mrreviewai.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## What I Build
+
+**[mrreviewai.com](https://mrreviewai.com)** — an independent AI tools review platform.
+
+The problem: 1,000s of AI tools, new ones every day, drowning in hype and pay-to-rank lists.
+People waste money and hours on tools that don't fit.
+
+The solution: Transparent Trust Scores, honest reviews, no paid rankings. Ever.
+
+---
+
+## Find Your AI Tool
+
+| Feature | Link |
+|---------|------|
+| ⚡ 60-second AI Tool Finder | [mrreviewai.com/find/](https://mrreviewai.com/find/) |
+| 🧩 Build your AI Stack | [mrreviewai.com/my-stack/](https://mrreviewai.com/my-stack/) |
+| 📋 Browse 326+ tools | [mrreviewai.com/ai-tools/](https://mrreviewai.com/ai-tools/) |
+| 🔌 Public REST API | [wp-json/mrai/v1/tools](https://mrreviewai.com/wp-json/mrai/v1/tools) |
+| 🤖 AI-readable data | [mrreviewai.com/llms.txt](https://mrreviewai.com/llms.txt) |
+
+---
+
+## MCP Server — Use Our Data Inside Claude & Cursor
+
+Search 326+ AI tools directly inside your AI editor:
+
+```bash
+claude mcp add mrreviewai -- npx -y mrreviewai-mcp
+Or add to Claude Desktop config:
+
+
+{
+  "mcpServers": {
+    "mrreviewai": {
+      "command": "npx",
+      "args": ["-y", "mrreviewai-mcp"]
+    }
+  }
+}
+Open Source Resources
+Repo	What's inside
+awesome-ai-tools	326+ curated AI tools across 32 categories — no paid rankings
+ai-stack-templates	Ready-to-use AI stacks for Marketers, Devs, Designers, Founders
+ai-tools-for-solopreneurs	The AI team that runs your whole business — 7 departments, $0 to start
+ai-tools-for-content-creators	Full AI workflow: Idea → Script → Record → Edit → Publish
+mrreviewai-mcp	MCP server — search AI tools inside Claude & Cursor
+Connect
+🌐 mrreviewai.com
+🐦 @MrReviewAi on X
+🦋 @mrreviewai.bsky.social
+💼 LinkedIn
